@@ -1,0 +1,36 @@
+# Rust / Anchor build output
+target/
+.anchor/
+*.so
+
+# Solana local validator state
+test-ledger/
+
+# Node / JS
+node_modules/
+dist/
+coverage/
+
+# Yarn / NPM
+yarn.lock
+package-lock.json
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Wallet keypairs — never commit these
+id.json
+*.json.key
+deploy-keypair.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
